@@ -279,7 +279,7 @@ export default function IntroAnimation({ items, onSelect }: IntroAnimationProps)
     return (
         <div
             ref={containerRef}
-            className="relative w-full h-full bg-[#EEF3F8] dark:bg-background overflow-hidden"
+            className="relative w-full h-full bg-[#F8FAFC] dark:bg-background overflow-hidden"
             onClick={advanceStage}
         >
             <div className="flex h-full w-full flex-col items-center justify-center perspective-1000">
@@ -326,8 +326,8 @@ export default function IntroAnimation({ items, onSelect }: IntroAnimationProps)
                         <LiveOrb
                             size={isMobile ? 64 : 96}
                             variant="custom"
-                            color="#98C1D9"
-                            eyeColor="#293241"
+                            color="#64748B"
+                            eyeColor="#0D0D0D"
                             isVisible={introPhase === 'circle' && morphValue < 0.5}
                         />
                     </motion.div>
@@ -357,8 +357,8 @@ export default function IntroAnimation({ items, onSelect }: IntroAnimationProps)
                         <LiveOrb
                             size={isMobile ? 64 : 96}
                             variant="custom"
-                            color="#98C1D9"
-                            eyeColor="#293241"
+                            color="#64748B"
+                            eyeColor="#0D0D0D"
                             isVisible={contentVisible}
                         />
                     </div>

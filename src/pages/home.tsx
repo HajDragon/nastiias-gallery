@@ -69,16 +69,16 @@ function FeedCard({
           <img {...thumbProps(artwork.image_url, "50vw")} alt={artwork.alt_text} className="h-full w-full rounded-lg object-cover" loading="lazy" />
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#293241]/85 via-[#293241]/30 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0D0D0D]/85 via-[#0D0D0D]/30 to-transparent" />
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 px-5 pb-8">
           <div className="min-w-0">
-            <h2 className="font-display text-3xl text-[#F0F7FF] drop-shadow-sm">{title}</h2>
-            <p className="mt-1.5 text-xs font-semibold tracking-[0.18em] text-[#F0F7FF]/75 uppercase">
+            <h2 className="font-display text-3xl text-[#F8FAFC] drop-shadow-sm">{title}</h2>
+            <p className="mt-1.5 text-xs font-semibold tracking-[0.18em] text-[#F8FAFC]/75 uppercase">
               {artwork.category?.name || t("artwork.gallery_piece")}
             </p>
           </div>
-          <svg viewBox="0 0 24 24" className={`h-7 w-7 shrink-0 drop-shadow-md ${liked ? "text-destructive" : "text-[#F0F7FF]/40"}`} aria-hidden="true">
+          <svg viewBox="0 0 24 24" className={`h-7 w-7 shrink-0 drop-shadow-md ${liked ? "text-destructive" : "text-[#F8FAFC]/40"}`} aria-hidden="true">
             <path
               d="M20.8 4.9a5.5 5.5 0 0 0-7.8 0L12 5.9l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.5l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"
               fill={liked ? "currentColor" : "none"}
@@ -96,8 +96,8 @@ function FeedCard({
             <svg viewBox="0 0 24 24" className="h-40 w-40 drop-shadow-[0_8px_24px_rgba(41,50,65,0.45)]">
               <path
                 d="M20.8 4.9a5.5 5.5 0 0 0-7.8 0L12 5.9l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.5l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"
-                fill="#F0F7FF"
-                stroke="#293241"
+                fill="#F8FAFC"
+                stroke="#0D0D0D"
                 strokeWidth="1.2"
                 strokeLinejoin="round"
               />
@@ -189,7 +189,7 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
                     fetchPriority={index === 0 ? "high" : undefined}
                   />
                 </div>
-                <span className="absolute top-4 right-4 grid h-8 w-8 place-items-center rounded-full bg-[#EEF3F8]/90 text-xs font-semibold text-[#293241] backdrop-blur-sm">
+                <span className="absolute top-4 right-4 grid h-8 w-8 place-items-center rounded-full bg-[#F8FAFC]/90 text-xs font-semibold text-[#0D0D0D] backdrop-blur-sm">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <ArtworkHoverCue />
