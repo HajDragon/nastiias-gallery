@@ -1,7 +1,7 @@
 <title>Ontwerp Overdracht</title>
 <style>
   /* Design plan — gallery design handover doc
-     Palette: doc's own recommended colors — canvas #EEF3FB / ink #1E2533 (13.75:1), blue action #2563EB
+     Palette: doc's own recommended colors — canvas #EEF3FB / ink #1E2533 (13.75:1), accent #A8C7E0
      Type: Magilio (display, section titles) + Libron (body) — same faces as the gallery site
      Layout: single reading column ~46rem, numbered sections with hairline dividers, priority cards */
   :root {
@@ -9,11 +9,11 @@
     --surface: #ffffff;
     --fg: #1e2533;
     --muted: #4c5a70;
-    --accent: #2563eb;
-    --accent-ink: #ffffff;
+    --accent: #a8c7e0;
+    --accent-ink: #293241;
     --line: #ccd8ec;
     --chip: #dce8fb;
-    --focus: #2563eb;
+    --focus: #a8c7e0;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
@@ -318,7 +318,7 @@
         <div class="swatch-row">
           <span class="swatch"><i style="background:#1E2533"></i>#1E2533 ink</span>
           <span class="swatch"><i style="background:#EEF3FB"></i>#EEF3FB canvas</span>
-          <span class="swatch"><i style="background:#2563EB"></i>#2563EB action</span>
+          <span class="swatch"><i style="background:#A8C7E0"></i>#A8C7E0 accent</span>
           <span class="swatch"><i style="background:#C0392B"></i>#C0392B error</span>
         </div>
       </li>
@@ -333,8 +333,8 @@
     <p class="intro">Het ontwerp is geaudit op de belangrijkste WCAG-eisen voor visuele toegankelijkheid.</p>
     <ul class="points">
       <li><strong>Touch Targets (Klikbare gebieden):</strong> Er is een projectdoel gesteld van minimaal 44x44 pixels, in lijn met de AAA Target Size (Enhanced) norm. Navigatieknoppen en categorie-filters zijn in het nieuwe ontwerp vergroot van 38/40px naar 48px hoogte (met 12px gap). Ook het 'verwijder bestand'-icoon in de admin heeft een exact klikgebied van 44x44px gekregen.</li>
-      <li><strong>Contrast van interactieve elementen:</strong> Blauwe actiekleuren (<code>#2563EB</code>) behalen een contrast van 5.17:1 op een witte achtergrond (AA-norm). Foutmeldingen (rood: <code>#C0392B</code>) behalen 5.44:1.</li>
-      <li><strong>Focus States:</strong> Om toetsenbordnavigatie te ondersteunen, zijn er expliciete focus visible staten ontworpen. Voor lichte achtergronden wordt een blauwe rand gebruikt, en voor donkere (navy) achtergronden een lichtblauwe inverse rand (<code>#A8C7E0</code> op navy, contrast 8.71:1). De randen simuleren visueel een 2px buitenrand met 2px afstand (offset).</li>
+      <li><strong>Contrast van interactieve elementen:</strong> Knoptekst (<code>#293241</code>) op het accent <code>#A8C7E0</code> behaalt 7.32:1 (AA-norm). Foutmeldingen (rood: <code>#C0392B</code>) behalen 5.44:1.</li>
+      <li><strong>Focus States:</strong> Om toetsenbordnavigatie te ondersteunen, zijn er expliciete focus visible staten ontworpen. Voor lichte achtergronden wordt een blauwe rand gebruikt, en voor donkere (navy) achtergronden een lichtblauwe inverse rand (<code>#A8C7E0</code> op #293241, contrast 7.32:1). De randen simuleren visueel een 2px buitenrand met 2px afstand (offset).</li>
     </ul>
   </section>
 
