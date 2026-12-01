@@ -107,7 +107,7 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#293241]/85 backdrop-blur-sm sm:p-6"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D0D0D]/85 backdrop-blur-sm sm:p-6"
       role="presentation"
       onMouseDown={handleBackdropClick}
     >
@@ -117,13 +117,13 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
         aria-modal="true"
         aria-labelledby="artwork-dialog-title"
       >
-        <div className="min-h-0 min-w-0 bg-[#293241] sm:h-full">
+        <div className="min-h-0 min-w-0 bg-[#0D0D0D] sm:h-full">
           <img src={artwork.image_url} alt={artwork.alt_text} className="h-full max-h-[46vh] w-full object-contain sm:max-h-none" />
         </div>
 
         <div className="flex min-h-0 min-w-0 flex-col sm:h-full">
           <div className="flex min-w-0 shrink-0 items-center gap-3 border-b border-border/15 px-4 py-3 sm:px-5">
-            <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-[#293241]">
+            <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-[#0D0D0D]">
               <img src="/nastias-gallery-logo.webp" alt="" className="h-5 w-auto object-contain invert" />
             </span>
             <p className="min-w-0 flex-1 truncate text-sm font-semibold">nastia.gallery</p>
@@ -161,7 +161,7 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
 
           <div className="min-h-0 min-w-0 flex-1 overflow-y-auto px-4 py-4 sm:px-5">
             <div className="flex min-w-0 gap-3">
-              <span className="grid h-8 w-8 shrink-0 place-items-center overflow-hidden rounded-full bg-[#293241]">
+              <span className="grid h-8 w-8 shrink-0 place-items-center overflow-hidden rounded-full bg-[#0D0D0D]">
                 <img src="/nastias-gallery-logo.webp" alt="" className="h-4 w-auto object-contain invert" />
               </span>
               <div className="min-w-0 flex-1">
