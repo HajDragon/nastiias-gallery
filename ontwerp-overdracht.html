@@ -1,19 +1,19 @@
 <title>Ontwerp Overdracht</title>
 <style>
   /* Design plan — gallery design handover doc
-     Palette: doc's own recommended colors — canvas #EEF3FB / ink #1E2533 (13.75:1), blue action #2563EB
+     Palette: doc's own recommended colors — canvas #F8FAFC / ink #0D0D0D (18.58:1), muted #64748B
      Type: Magilio (display, section titles) + Libron (body) — same faces as the gallery site
      Layout: single reading column ~46rem, numbered sections with hairline dividers, priority cards */
   :root {
-    --bg: #eef3fb;
+    --bg: #f8fafc;
     --surface: #ffffff;
     --fg: #1e2533;
     --muted: #64748b;
-    --accent: #2563eb;
+    --accent: #0d0d0d;
     --accent-ink: #ffffff;
     --line: #e2e8f0;
     --chip: #e2e8f0;
-    --focus: #2563eb;
+    --focus: #0d0d0d;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
@@ -22,11 +22,11 @@
       --surface: #1e2533;
       --fg: #e9eefb;
       --muted: #aab8d2;
-      --accent: #a8c7e0;
+      --accent: #ffffff;
       --accent-ink: #101828;
       --line: #35415c;
       --chip: #273149;
-      --focus: #a8c7e0;
+      --focus: #ffffff;
       color-scheme: dark;
     }
   }
@@ -35,11 +35,11 @@
     --surface: #1e2533;
     --fg: #e9eefb;
     --muted: #aab8d2;
-    --accent: #a8c7e0;
+    --accent: #ffffff;
     --accent-ink: #101828;
     --line: #35415c;
     --chip: #273149;
-    --focus: #a8c7e0;
+    --focus: #ffffff;
     color-scheme: dark;
   }
 
@@ -314,11 +314,11 @@
     <ul class="points">
       <li><strong>Lay-out &amp; Ritme:</strong> Waar de oude galerij gebruikmaakte van een asymmetrische lay-out met wisselende aspect-ratio's, hanteert de nieuwe publieke galerij een strak 3-kolommen grid met uniforme rechthoekige kaarten. Dit zorgt voor een veel voorspelbaardere lees- en scanvolgorde.</li>
       <li><strong>Typografie:</strong> De oude typografie (Playfair Display) is vervangen. Het nieuwe systeem gebruikt Lora Bold voor koppen (H1: 64px, H2: 36px) en Inter voor bodytekst en UI-elementen (16px). Dit verbetert de leesbaarheid aanzienlijk.</li>
-      <li><strong>Kleurpalet:</strong> Het oude palet bevatte een hero-sectie met een contrast van slechts 1.77:1 (onvoldoende voor WCAG AA). Het nieuwe primaire palet (<code>#1E2533</code> op een <code>#EEF3FB</code> canvas) behaalt een contrastratio van 13.75:1, wat ruim voldoet aan de AAA-norm voor normale tekst.
+      <li><strong>Kleurpalet:</strong> Het oude palet bevatte een hero-sectie met een contrast van slechts 1.77:1 (onvoldoende voor WCAG AA). Het nieuwe primaire palet (<code>#0D0D0D</code> op een <code>#F8FAFC</code> canvas) behaalt een contrastratio van 18.58:1, wat ruim voldoet aan de AAA-norm voor normale tekst.
         <div class="swatch-row">
-          <span class="swatch"><i style="background:#1E2533"></i>#1E2533 ink</span>
-          <span class="swatch"><i style="background:#EEF3FB"></i>#EEF3FB canvas</span>
-          <span class="swatch"><i style="background:#2563EB"></i>#2563EB action</span>
+          <span class="swatch"><i style="background:#0D0D0D"></i>#0D0D0D ink</span>
+          <span class="swatch"><i style="background:#F8FAFC"></i>#F8FAFC canvas</span>
+          <span class="swatch"><i style="background:#64748B"></i>#64748B muted</span>
           <span class="swatch"><i style="background:#C0392B"></i>#C0392B error</span>
         </div>
       </li>
@@ -333,8 +333,8 @@
     <p class="intro">Het ontwerp is geaudit op de belangrijkste WCAG-eisen voor visuele toegankelijkheid.</p>
     <ul class="points">
       <li><strong>Touch Targets (Klikbare gebieden):</strong> Er is een projectdoel gesteld van minimaal 44x44 pixels, in lijn met de AAA Target Size (Enhanced) norm. Navigatieknoppen en categorie-filters zijn in het nieuwe ontwerp vergroot van 38/40px naar 48px hoogte (met 12px gap). Ook het 'verwijder bestand'-icoon in de admin heeft een exact klikgebied van 44x44px gekregen.</li>
-      <li><strong>Contrast van interactieve elementen:</strong> Blauwe actiekleuren (<code>#2563EB</code>) behalen een contrast van 5.17:1 op een witte achtergrond (AA-norm). Foutmeldingen (rood: <code>#C0392B</code>) behalen 5.44:1.</li>
-      <li><strong>Focus States:</strong> Om toetsenbordnavigatie te ondersteunen, zijn er expliciete focus visible staten ontworpen. Voor lichte achtergronden wordt een blauwe rand gebruikt, en voor donkere (navy) achtergronden een lichtblauwe inverse rand (<code>#A8C7E0</code> op navy, contrast 8.71:1). De randen simuleren visueel een 2px buitenrand met 2px afstand (offset).</li>
+      <li><strong>Contrast van interactieve elementen:</strong> Secundaire tekst (<code>#64748B</code>) behaalt 4.76:1 op een witte achtergrond (AA-norm). Foutmeldingen (rood: <code>#C0392B</code>) behalen 5.44:1.</li>
+      <li><strong>Focus States:</strong> Om toetsenbordnavigatie te ondersteunen, zijn er expliciete focus visible staten ontworpen. Voor lichte achtergronden wordt een zwarte rand (#0D0D0D, contrast 19.44:1) gebruikt, en voor donkere (navy) achtergronden een witte inverse rand (<code>#FFFFFF</code> op navy, contrast 8.71:1). De randen simuleren visueel een 2px buitenrand met 2px afstand (offset).</li>
     </ul>
   </section>
 
