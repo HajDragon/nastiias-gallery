@@ -4,7 +4,7 @@ import FilterBar from "@/components/FilterBar"
 import IntroAnimation from "@/components/ui/intro-animation"
 import { artworks, categories } from "@/data/artworks"
 import { useTranslation } from "@/lib/i18n"
-import ThumbPicture from "@/components/ThumbPicture"
+import ThumbPicture, { at as thumbUrl } from "@/components/ThumbPicture"
 import type { Artwork } from "@/types/artwork"
 
 // Port of pages/welcome.tsx. Pagination is client-side here: the main project
@@ -143,7 +143,7 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
     <main id="top">
       <section className="h-[100dvh] overflow-hidden" aria-label={t("welcome.aria_intro")}>
         <IntroAnimation
-          items={artworks.slice(0, 12).map((artwork) => ({ image: artwork.image_url, alt: artwork.alt_text }))}
+          items={artworks.slice(0, 12).map((artwork) => ({ image: thumbUrl(artwork.image_url, 400, "webp"), alt: artwork.alt_text }))}
           onSelect={(index) => {
             const artwork = artworks[index]
             if (artwork) onSelect(artwork)
