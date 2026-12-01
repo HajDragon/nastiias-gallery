@@ -5,10 +5,10 @@ import { useTranslation } from "@/lib/i18n"
 const empty = { name: "", email: "", message: "", consent: false }
 
 const inputClass =
-  "rounded-lg border border-[#F8FAFC]/20 bg-white px-4 py-3 text-base tracking-normal text-[#0D0D0D] normal-case outline-none transition-colors placeholder:text-[#0D0D0D]/40 focus:border-primary-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-blue dark:border-border dark:bg-background dark:text-foreground dark:placeholder:text-muted-foreground/60"
+  "rounded-lg border border-[#F0F7FF]/20 bg-white px-4 py-3 text-base tracking-normal text-[#293241] normal-case outline-none transition-colors placeholder:text-[#293241]/40 focus:border-primary-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-blue dark:border-border dark:bg-background dark:text-foreground dark:placeholder:text-muted-foreground/60"
 
 const labelClass =
-  "grid gap-2 text-xs font-semibold tracking-[0.18em] text-[#F8FAFC] uppercase dark:text-card-foreground"
+  "grid gap-2 text-xs font-semibold tracking-[0.18em] text-[#F0F7FF] uppercase dark:text-card-foreground"
 
 export default function ContactFooter() {
   const { t } = useTranslation()
@@ -40,7 +40,7 @@ export default function ContactFooter() {
           <div>
             <p className="mb-4 text-xs font-semibold tracking-[0.22em] text-primary-blue uppercase">{t("contact.eyebrow")}</p>
             <h2 className="max-w-md font-display text-4xl leading-[0.95] tracking-[-0.04em] sm:text-5xl lg:text-6xl">{t("contact.title")}</h2>
-            <p className="mt-5 max-w-sm text-sm leading-6 text-[#F8FAFC]/65 dark:text-muted-foreground">{t("contact.body")}</p>
+            <p className="mt-5 max-w-sm text-sm leading-6 text-[#F0F7FF]/65 dark:text-muted-foreground">{t("contact.body")}</p>
           </div>
         </div>
 
@@ -88,7 +88,7 @@ export default function ContactFooter() {
               className={`resize-none leading-6 ${inputClass}`}
             />
           </label>
-          <label className="flex items-start gap-3 text-xs leading-5 text-[#F8FAFC]/75 dark:text-muted-foreground">
+          <label className="flex items-start gap-3 text-xs leading-5 text-[#F0F7FF]/75 dark:text-muted-foreground">
             <input
               type="checkbox"
               name="consent"
@@ -107,7 +107,7 @@ export default function ContactFooter() {
           <button
             type="submit"
             disabled={processing}
-            className="mt-2 flex w-full items-center justify-between rounded-full bg-primary-blue px-6 py-4 text-xs font-semibold tracking-[0.18em] text-primary-on-blue uppercase transition-colors hover:bg-white hover:text-[#0D0D0D] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-blue disabled:opacity-60 sm:w-auto sm:min-w-52 dark:hover:bg-primary-blue/80 dark:hover:text-primary-on-blue"
+            className="mt-2 flex w-full items-center justify-between rounded-full bg-primary-blue px-6 py-4 text-xs font-semibold tracking-[0.18em] text-primary-on-blue uppercase transition-colors hover:bg-white hover:text-[#293241] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-blue disabled:opacity-60 sm:w-auto sm:min-w-52 dark:hover:bg-primary-blue/80 dark:hover:text-primary-on-blue"
           >
             {processing ? t("contact.sending") : t("contact.send")}
             <span aria-hidden="true">→</span>
