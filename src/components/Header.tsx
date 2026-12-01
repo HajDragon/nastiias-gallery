@@ -89,7 +89,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(true)}
-            className="grid size-10 place-items-center justify-self-start rounded-md transition-colors hover:bg-header-foreground/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-header-foreground"
+            className="grid size-11 place-items-center justify-self-start rounded-md transition-colors hover:bg-header-foreground/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-header-foreground"
             aria-label={t("nav.menu")}
             aria-expanded={mobileMenuOpen}
           >
@@ -98,7 +98,7 @@ export default function Header() {
 
           <a href={routes.home} className="flex min-w-0 items-center justify-self-center" aria-label={t("nav.home")}>
             <img
-              src="/nastias-gallery-logo.png"
+              src="/nastias-gallery-logo.webp"
               alt=""
               width={1067}
               height={772}
@@ -106,14 +106,14 @@ export default function Header() {
             />
           </a>
 
-          <div className="w-10" aria-hidden="true" />
+          <div className="w-11" aria-hidden="true" />
         </div>
 
         <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen} label={t("nav.main")}>
           <nav className="flex flex-1 flex-col overflow-y-auto px-4 py-6" aria-label={t("nav.main")}>
             <div className="flex items-center gap-3 px-2 pb-2">
               <span className="grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-header">
-                <img src="/nastias-gallery-logo.png" alt="" className="h-6 w-auto object-contain invert" />
+                <img src="/nastias-gallery-logo.webp" alt="" className="h-6 w-auto object-contain invert" />
               </span>
               <span className="min-w-0 truncate font-display text-lg tracking-tight text-foreground">nastia.gallery</span>
             </div>
@@ -154,7 +154,7 @@ export default function Header() {
             )}
 
             <div className="mt-2 flex items-center justify-between gap-4 border-t border-border/15 pt-4">
-              <span className="text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+              <span className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
                 {t("settings.appearance")}
               </span>
               <ThemeToggle
@@ -192,7 +192,7 @@ export default function Header() {
         <div className="mx-auto flex max-w-[1440px] flex-col items-center gap-4 px-5 pt-[calc(env(safe-area-inset-top)+1.5rem)] pb-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-8 lg:px-12">
           <a href={routes.home} className="flex shrink-0" aria-label={t("nav.home")}>
             <img
-              src="/nastias-gallery-logo.png"
+              src="/nastias-gallery-logo.webp"
               alt=""
               width={1067}
               height={772}

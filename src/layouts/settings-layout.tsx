@@ -37,7 +37,7 @@ export default function SettingsLayout({ children }: { children: ReactNode }) {
                       key={item.route}
                       href={routes[item.route]}
                       aria-current={active ? "page" : undefined}
-                      className={`shrink-0 rounded-full border px-4 py-2 text-[10px] font-semibold tracking-[0.15em] uppercase transition-colors sm:text-[11px] ${
+                      className={`shrink-0 inline-flex min-h-11 items-center rounded-full border px-4 text-xs font-semibold tracking-[0.15em] uppercase transition-colors sm:text-xs ${
                         active
                           ? "border-primary bg-primary text-primary-foreground"
                           : "border-border text-foreground hover:border-primary-blue hover:bg-primary-blue/20"

@@ -29,7 +29,7 @@ export default function LanguageSwitcher({ className }: { className?: string }) 
           aria-label={availableLocales[code]}
           title={availableLocales[code]}
           className={cn(
-            "rounded-full px-2 py-1 text-[10px] font-semibold tracking-[0.14em] uppercase transition-colors",
+            "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-2 text-xs font-semibold tracking-[0.14em] uppercase transition-colors",
             locale === code
               ? "bg-[var(--ls-accent)] text-[var(--ls-accent-fg)]"
               : "text-[var(--ls-fg)]/60 hover:bg-[var(--ls-accent)]/20 hover:text-[var(--ls-fg)]",

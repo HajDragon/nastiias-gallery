@@ -4,6 +4,7 @@ import FilterBar from "@/components/FilterBar"
 import IntroAnimation from "@/components/ui/intro-animation"
 import { artworks, categories } from "@/data/artworks"
 import { useTranslation } from "@/lib/i18n"
+import { thumbProps } from "@/lib/utils"
 import type { Artwork } from "@/types/artwork"
 
 // Port of pages/welcome.tsx. Pagination is client-side here: the main project
@@ -65,7 +66,7 @@ function FeedCard({
         aria-label={t("welcome.double_tap_to_like", { title })}
       >
         <div className="h-full w-full bg-card">
-          <img src={artwork.image_url} alt={artwork.alt_text} className="h-full w-full rounded-lg object-cover" loading="lazy" />
+          <img {...thumbProps(artwork.image_url, "50vw")} alt={artwork.alt_text} className="h-full w-full rounded-lg object-cover" loading="lazy" />
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#293241]/85 via-[#293241]/30 to-transparent" />
@@ -73,7 +74,7 @@ function FeedCard({
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 px-5 pb-8">
           <div className="min-w-0">
             <h2 className="font-display text-3xl text-[#F0F7FF] drop-shadow-sm">{title}</h2>
-            <p className="mt-1.5 text-[10px] font-semibold tracking-[0.18em] text-[#F0F7FF]/75 uppercase">
+            <p className="mt-1.5 text-xs font-semibold tracking-[0.18em] text-[#F0F7FF]/75 uppercase">
               {artwork.category?.name || t("artwork.gallery_piece")}
             </p>
           </div>
@@ -160,7 +161,7 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
           <FilterBar active={activeCategory} onChange={setActiveCategory} categories={categories.map((category) => category.name)} />
         </div>
 
-        <p className="mt-2 mb-2 text-center text-[11px] font-semibold tracking-[0.3em] text-muted-foreground uppercase sm:hidden">
+        <p className="mt-2 mb-2 text-center text-xs font-semibold tracking-[0.3em] text-muted-foreground uppercase sm:hidden">
           {t("welcome.scroll")}
         </p>
 
@@ -181,14 +182,14 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
               >
                 <div className="aspect-[4/5] w-full bg-card">
                   <img
-                    src={artwork.image_url}
+                    {...thumbProps(artwork.image_url, "(min-width: 1024px) 33vw, 100vw")}
                     alt={artwork.alt_text}
                     className="h-full w-full rounded-lg object-cover transition-transform duration-700 ease-out group-hover/image:scale-[1.035]"
                     loading={index < 3 ? "eager" : "lazy"}
                     fetchPriority={index === 0 ? "high" : undefined}
                   />
                 </div>
-                <span className="absolute top-4 right-4 grid h-8 w-8 place-items-center rounded-full bg-[#EEF3F8]/90 text-[10px] font-semibold text-[#293241] backdrop-blur-sm">
+                <span className="absolute top-4 right-4 grid h-8 w-8 place-items-center rounded-full bg-[#EEF3F8]/90 text-xs font-semibold text-[#293241] backdrop-blur-sm">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <ArtworkHoverCue />
@@ -198,7 +199,7 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
                   <h2 className="font-display text-xl leading-tight tracking-[-0.02em] sm:text-[1.5rem]">{artwork.title || t("artwork.untitled")}</h2>
                   <span className="h-2 w-2 shrink-0 rounded-full bg-primary-blue transition-transform duration-300 group-hover:scale-150" aria-hidden="true" />
                 </div>
-                <p className="mt-1.5 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+                <p className="mt-1.5 text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
                   {artwork.category?.name || t("artwork.gallery_piece")}
                 </p>
               </div>

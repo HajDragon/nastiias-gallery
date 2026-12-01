@@ -20,7 +20,7 @@ export default function ArtworkHoverCue() {
           />
           <path d="M14.5 3v-2M19 5l1.5-1.5M20.5 9h2" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
         </svg>
-        <span className="text-[9px] font-semibold tracking-[0.14em] uppercase">{t("home.click_me")}</span>
+        <span className="text-xs font-semibold tracking-[0.14em] uppercase">{t("home.click_me")}</span>
       </span>
     </span>
   )

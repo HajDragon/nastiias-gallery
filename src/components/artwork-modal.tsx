@@ -124,7 +124,7 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
         <div className="flex min-h-0 min-w-0 flex-col sm:h-full">
           <div className="flex min-w-0 shrink-0 items-center gap-3 border-b border-border/15 px-4 py-3 sm:px-5">
             <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-[#293241]">
-              <img src="/nastias-gallery-logo.png" alt="" className="h-5 w-auto object-contain invert" />
+              <img src="/nastias-gallery-logo.webp" alt="" className="h-5 w-auto object-contain invert" />
             </span>
             <p className="min-w-0 flex-1 truncate text-sm font-semibold">nastia.gallery</p>
             <button
@@ -162,13 +162,13 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
           <div className="min-h-0 min-w-0 flex-1 overflow-y-auto px-4 py-4 sm:px-5">
             <div className="flex min-w-0 gap-3">
               <span className="grid h-8 w-8 shrink-0 place-items-center overflow-hidden rounded-full bg-[#293241]">
-                <img src="/nastias-gallery-logo.png" alt="" className="h-4 w-auto object-contain invert" />
+                <img src="/nastias-gallery-logo.webp" alt="" className="h-4 w-auto object-contain invert" />
               </span>
               <div className="min-w-0 flex-1">
                 <h2 id="artwork-dialog-title" className="font-display text-xl leading-tight tracking-[-0.02em] sm:text-2xl">
                   {artwork.title || t("artwork.untitled")}
                 </h2>
-                <p className="mt-1 text-[9px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+                <p className="mt-1 text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
                   {artwork.category?.name || t("artwork.gallery_piece")}
                 </p>
                 <p className="mt-3 text-sm leading-6 [overflow-wrap:anywhere] text-foreground/85">
@@ -188,7 +188,7 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
                         alt={comment.user.display_name}
                         className="size-8 shrink-0"
                         fallback={getInitials(comment.user.display_name)}
-                        fallbackClassName="bg-accent text-[10px] font-semibold text-accent-foreground"
+                        fallbackClassName="bg-accent text-xs font-semibold text-accent-foreground"
                       />
                       <div className="min-w-0 flex-1">
                         <p className="pt-1 text-sm leading-6 [overflow-wrap:anywhere] whitespace-pre-wrap">
@@ -231,14 +231,14 @@ export default function ArtworkModal({ artwork, onClose }: { artwork: Artwork; o
             </div>
             <div className="flex shrink-0 items-center gap-3">
               <span
-                className={`text-[10px] font-semibold tracking-[0.16em] uppercase ${newComment.length > 250 ? "text-destructive" : "text-muted-foreground"}`}
+                className={`text-xs font-semibold tracking-[0.16em] uppercase ${newComment.length > 250 ? "text-destructive" : "text-muted-foreground"}`}
               >
                 {newComment.length}/{MAX_COMMENT}
               </span>
               <button
                 type="submit"
                 disabled={!newComment.trim() || submittingComment}
-                className="text-[10px] font-semibold tracking-[0.16em] uppercase transition-opacity disabled:cursor-not-allowed disabled:opacity-30"
+                className="text-xs font-semibold tracking-[0.16em] uppercase transition-opacity disabled:cursor-not-allowed disabled:opacity-30"
               >
                 {submittingComment ? t("artwork.posting") : t("artwork.post")}
               </button>

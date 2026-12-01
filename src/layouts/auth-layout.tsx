@@ -21,7 +21,7 @@ export default function AuthLayout({
         <div className="flex flex-col gap-8">
           <div className="flex flex-col items-center gap-4">
             <a href={routes.home} className="flex flex-col items-center gap-2">
-              <img src="/nastias-gallery-logo.png" alt={heading} className="h-28 w-auto dark:invert" />
+              <img src="/nastias-gallery-logo.webp" alt={heading} className="h-28 w-auto dark:invert" />
               <span className="sr-only">{heading}</span>
             </a>
 

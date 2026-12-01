@@ -8,7 +8,7 @@ const inputClass =
   "rounded-lg border border-[#F0F7FF]/20 bg-white px-4 py-3 text-base tracking-normal text-[#293241] normal-case outline-none transition-colors placeholder:text-[#293241]/40 focus:border-primary-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-blue dark:border-border dark:bg-background dark:text-foreground dark:placeholder:text-muted-foreground/60"
 
 const labelClass =
-  "grid gap-2 text-[10px] font-semibold tracking-[0.18em] text-[#F0F7FF] uppercase dark:text-card-foreground"
+  "grid gap-2 text-xs font-semibold tracking-[0.18em] text-[#F0F7FF] uppercase dark:text-card-foreground"
 
 export default function ContactFooter() {
   const { t } = useTranslation()
@@ -38,7 +38,7 @@ export default function ContactFooter() {
       <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-12 lg:py-20">
         <div className="flex flex-col justify-between gap-10">
           <div>
-            <p className="mb-4 text-[10px] font-semibold tracking-[0.22em] text-primary-blue uppercase">{t("contact.eyebrow")}</p>
+            <p className="mb-4 text-xs font-semibold tracking-[0.22em] text-primary-blue uppercase">{t("contact.eyebrow")}</p>
             <h2 className="max-w-md font-display text-4xl leading-[0.95] tracking-[-0.04em] sm:text-5xl lg:text-6xl">{t("contact.title")}</h2>
             <p className="mt-5 max-w-sm text-sm leading-6 text-[#F0F7FF]/65 dark:text-muted-foreground">{t("contact.body")}</p>
           </div>
