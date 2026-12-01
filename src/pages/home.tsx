@@ -4,7 +4,7 @@ import FilterBar from "@/components/FilterBar"
 import IntroAnimation from "@/components/ui/intro-animation"
 import { artworks, categories } from "@/data/artworks"
 import { useTranslation } from "@/lib/i18n"
-import { thumbProps } from "@/lib/utils"
+import ThumbPicture from "@/components/ThumbPicture"
 import type { Artwork } from "@/types/artwork"
 
 // Port of pages/welcome.tsx. Pagination is client-side here: the main project
@@ -66,7 +66,7 @@ function FeedCard({
         aria-label={t("welcome.double_tap_to_like", { title })}
       >
         <div className="h-full w-full bg-card">
-          <img {...thumbProps(artwork.image_url, "50vw")} alt={artwork.alt_text} className="h-full w-full rounded-lg object-cover" loading="lazy" />
+          <ThumbPicture url={artwork.image_url} alt={artwork.alt_text} className="h-full w-full rounded-lg object-cover" loading="lazy" />
         </div>
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#293241]/85 via-[#293241]/30 to-transparent" />
@@ -181,8 +181,8 @@ export default function Home({ onSelect }: { onSelect: (artwork: Artwork) => voi
                 aria-label={t("artwork.open", { title: artwork.title || t("artwork.untitled") })}
               >
                 <div className="aspect-[4/5] w-full bg-card">
-                  <img
-                    {...thumbProps(artwork.image_url, "(min-width: 1024px) 33vw, 100vw")}
+                  <ThumbPicture
+                    url={artwork.image_url}
                     alt={artwork.alt_text}
                     className="h-full w-full rounded-lg object-cover transition-transform duration-700 ease-out group-hover/image:scale-[1.035]"
                     loading={index < 3 ? "eager" : "lazy"}
