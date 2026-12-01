@@ -4,7 +4,7 @@ import ArtworkHoverCue from "@/components/ArtworkHoverCue"
 import FilterBar from "@/components/FilterBar"
 import { artworks, categories } from "@/data/artworks"
 import { useTranslation } from "@/lib/i18n"
-import { thumbProps } from "@/lib/utils"
+import ThumbPicture from "@/components/ThumbPicture"
 import type { Artwork } from "@/types/artwork"
 
 // Port of pages/gallery/index.tsx. The main project pages 18 artworks per
@@ -63,8 +63,8 @@ export default function Gallery({ onSelect }: { onSelect: (artwork: Artwork) => 
                 aria-label={t("artwork.open", { title: artwork.title || t("artwork.untitled") })}
               >
                 <div className={`bg-card ${masonryAspects[index % masonryAspects.length]}`}>
-                  <img
-                    {...thumbProps(artwork.image_url, "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw")}
+                  <ThumbPicture
+                    url={artwork.image_url}
                     alt={artwork.alt_text}
                     className="h-full w-full rounded-lg object-cover transition-transform duration-700 ease-out group-hover/image:scale-[1.3]"
                     loading="lazy"
