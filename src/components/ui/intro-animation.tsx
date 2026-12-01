@@ -84,7 +84,7 @@ function FlipCard({ src, alt, onClick, onHoverChange, target, width, height }: F
                     style={{ backfaceVisibility: 'hidden', transform: 'rotateY(180deg)' }}
                 >
                     <div className="text-center">
-                        <p className="text-[8px] font-bold text-blue-400 uppercase tracking-widest mb-1">
+                        <p className="text-xs font-bold text-blue-400 uppercase tracking-widest mb-1">
                             {t('intro.view')}
                         </p>
                         <p className="text-xs font-medium text-white">
@@ -309,7 +309,7 @@ export default function IntroAnimation({ items, onSelect }: IntroAnimationProps)
                             event.stopPropagation();
                             advanceStage();
                         }}
-                        className="pointer-events-auto mt-4 text-xs font-bold tracking-[0.2em] text-gray-500 dark:text-muted-foreground transition-colors hover:text-foreground"
+                        className="pointer-events-auto mt-4 min-h-11 px-4 text-xs font-bold tracking-[0.2em] text-gray-500 dark:text-muted-foreground transition-colors hover:text-foreground"
                     >
                         {t('intro.explore')}
                     </motion.button>
@@ -349,7 +349,7 @@ export default function IntroAnimation({ items, onSelect }: IntroAnimationProps)
                             event.stopPropagation();
                             advanceStage();
                         }}
-                        className="pointer-events-auto mt-6 text-xs font-bold tracking-[0.2em] text-gray-500 dark:text-muted-foreground transition-colors hover:text-foreground"
+                        className="pointer-events-auto mt-6 min-h-11 px-4 text-xs font-bold tracking-[0.2em] text-gray-500 dark:text-muted-foreground transition-colors hover:text-foreground"
                     >
                         {t('intro.continue')}
                     </button>

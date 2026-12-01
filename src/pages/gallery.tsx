@@ -4,6 +4,7 @@ import ArtworkHoverCue from "@/components/ArtworkHoverCue"
 import FilterBar from "@/components/FilterBar"
 import { artworks, categories } from "@/data/artworks"
 import { useTranslation } from "@/lib/i18n"
+import { thumbProps } from "@/lib/utils"
 import type { Artwork } from "@/types/artwork"
 
 // Port of pages/gallery/index.tsx. The main project pages 18 artworks per
@@ -34,7 +35,7 @@ export default function Gallery({ onSelect }: { onSelect: (artwork: Artwork) => 
     <main id="gallery">
       <section className="mx-auto max-w-[1440px] px-5 pt-14 pb-10 sm:px-8 sm:pt-20 sm:pb-12 lg:px-12 lg:pt-24">
         <div className="text-center">
-          <p className="mb-5 flex items-center gap-3 text-[10px] font-semibold tracking-[0.24em] uppercase sm:text-xs justify-center">
+          <p className="mb-5 flex items-center gap-3 text-xs font-semibold tracking-[0.24em] uppercase sm:text-xs justify-center">
             <span className="h-px w-8 bg-primary-blue" />
             {t("gallery.eyebrow")}
           </p>
@@ -63,7 +64,7 @@ export default function Gallery({ onSelect }: { onSelect: (artwork: Artwork) => 
               >
                 <div className={`bg-card ${masonryAspects[index % masonryAspects.length]}`}>
                   <img
-                    src={artwork.image_url}
+                    {...thumbProps(artwork.image_url, "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw")}
                     alt={artwork.alt_text}
                     className="h-full w-full rounded-lg object-cover transition-transform duration-700 ease-out group-hover/image:scale-[1.3]"
                     loading="lazy"
@@ -76,7 +77,7 @@ export default function Gallery({ onSelect }: { onSelect: (artwork: Artwork) => 
                   <h2 className="font-display text-base leading-tight tracking-[-0.02em] sm:text-lg">{artwork.title || t("artwork.untitled")}</h2>
                   <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary-blue transition-transform duration-300 group-hover:scale-150" aria-hidden="true" />
                 </div>
-                <p className="mt-1.5 text-[9px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+                <p className="mt-1.5 text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
                   {artwork.category?.name || t("artwork.gallery_piece")}
                 </p>
               </div>
